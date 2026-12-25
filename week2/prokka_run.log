@@ -1,0 +1,813 @@
+[07:23:42] This is prokka 1.15.6
+[07:23:42] Written by Torsten Seemann <torsten.seemann@gmail.com>
+[07:23:42] Homepage is https://github.com/tseemann/prokka
+[07:23:42] Local time is Fri Dec 25 07:23:42 2026
+[07:23:42] You are vscode
+[07:23:42] Operating system is linux
+[07:23:42] You have BioPerl 1.7.8
+[07:23:42] System has 2 cores.
+[07:23:42] Will use maximum of 2 cores.
+[07:23:42] Annotating as >>> Bacteria <<<
+[07:23:42] Creating new output folder: ecoli_k12
+[07:23:42] Running: mkdir -p ecoli_k12
+[07:23:42] Using filename prefix: ecoli_k12.XXX
+[07:23:42] Setting HMMER_NCPU=1
+[07:23:42] Writing log to: ecoli_k12/ecoli_k12.log
+[07:23:42] Command: /home/vscode/brsp-env/bin/prokka --outdir ecoli_k12 --prefix ecoli_k12 --kingdom Bacteria --genus Escherichia --species coli --strain K-12 --locustag ECOLI --cpus 2 --force ecoli_k12.fna
+[07:23:42] Looking for 'aragorn' - found /home/vscode/brsp-env/bin/aragorn
+[07:23:42] Determined aragorn version is v1.2 from 'ARAGORN v1.2.41 Dean Laslett'
+[07:23:42] Looking for 'barrnap' - found /home/vscode/brsp-env/bin/barrnap
+[07:23:42] Determined barrnap version is v1.10 from 'barrnap 1.10.5'
+[07:23:42] Looking for 'blastp' - found /home/vscode/brsp-env/bin/blastp
+[07:23:44] Determined blastp version is v2.16 from 'blastp: 2.16.0+'
+[07:23:44] Looking for 'cmpress' - found /home/vscode/brsp-env/bin/cmpress
+[07:23:44] Determined cmpress version is v1.1 from '# INFERNAL 1.1.5 (Sep 2023)'
+[07:23:44] Looking for 'cmscan' - found /home/vscode/brsp-env/bin/cmscan
+[07:23:44] Determined cmscan version is v1.1 from '# INFERNAL 1.1.5 (Sep 2023)'
+[07:23:44] Looking for 'egrep' - found /usr/bin/egrep
+[07:23:44] Looking for 'find' - found /usr/bin/find
+[07:23:44] Looking for 'grep' - found /usr/bin/grep
+[07:23:44] Looking for 'hmmpress' - found /home/vscode/brsp-env/bin/hmmpress
+[07:23:44] Determined hmmpress version is v3.4 from '# HMMER 3.4 (Aug 2023); http://hmmer.org/'
+[07:23:44] Looking for 'hmmscan' - found /home/vscode/brsp-env/bin/hmmscan
+[07:23:44] Determined hmmscan version is v3.4 from '# HMMER 3.4 (Aug 2023); http://hmmer.org/'
+[07:23:44] Looking for 'java' - found /home/vscode/brsp-env/bin/java
+[07:23:44] Looking for 'makeblastdb' - found /home/vscode/brsp-env/bin/makeblastdb
+[07:23:44] Determined makeblastdb version is v2.16 from 'makeblastdb: 2.16.0+'
+[07:23:44] Looking for 'minced' - found /home/vscode/brsp-env/bin/minced
+Picked up JAVA_TOOL_OPTIONS: -Xlog:disable -Xlog:all=warning:stderr
+[07:23:45] Determined minced version is v4.2 from 'minced 0.4.2'
+[07:23:45] Looking for 'parallel' - found /home/vscode/brsp-env/bin/parallel
+[07:23:45] Determined parallel version is 20260922 from 'GNU parallel 20260922'
+[07:23:45] Looking for 'prodigal' - found /home/vscode/brsp-env/bin/prodigal
+[07:23:45] Determined prodigal version is v2.6 from 'Prodigal V2.6.3: February, 2016'
+[07:23:45] Looking for 'prokka-genbank_to_fasta_db' - found /home/vscode/brsp-env/bin/prokka-genbank_to_fasta_db
+[07:23:45] Looking for 'sed' - found /usr/bin/sed
+[07:23:45] Looking for 'tbl2asn' - found /home/vscode/brsp-env/bin/tbl2asn
+[07:23:45] Determined tbl2asn version is v25.7 from 'tbl2asn 25.7   arguments:'
+[07:23:45] Using genetic code table 11.
+[07:23:45] Loading and checking input file: ecoli_k12.fna
+[07:23:45] Wrote 1 contigs totalling 4641652 bp.
+[07:23:45] Predicting tRNAs and tmRNAs
+[07:23:45] Running: aragorn -l -gc11  -w ecoli_k12\/ecoli_k12\.fna
+[07:23:46] 1 tRNA-Ile [225381,225457] 35 (gat)
+[07:23:46] 2 tRNA-Ala [225500,225575] 34 (tgc)
+[07:23:46] 3 tRNA-Asp [228928,229004] 35 (gtc)
+[07:23:46] 4 tRNA-Asp [236931,237007] 35 (gtc)
+[07:23:46] 5 tRNA-Thr [262871,262946] 34 (cgt)
+[07:23:46] 6 tRNA-Ser [345334,345414] 38 (gga)
+[07:23:46] 7 tRNA-Arg [564723,564799] 35 (tct)
+[07:23:46] 8 tRNA-Gln c[696430,696504] 33 (ctg)
+[07:23:46] 9 tRNA-Gln c[696542,696616] 33 (ctg)
+[07:23:46] 10 tRNA-Met c[696664,696740] 35 (cat)
+[07:23:46] 11 tRNA-Gln c[696756,696830] 33 (ttg)
+[07:23:46] 12 tRNA-Gln c[696865,696939] 33 (ttg)
+[07:23:46] 13 tRNA-Leu c[696963,697047] 35 (tag)
+[07:23:46] 14 tRNA-Met c[697057,697133] 35 (cat)
+[07:23:46] 15 tRNA-Lys [780554,780629] 34 (ttt)
+[07:23:46] 16 tRNA-Val [780765,780840] 34 (tac)
+[07:23:46] 17 tRNA-Lys [780843,780918] 34 (ttt)
+[07:23:46] 18 tRNA-Val [781068,781143] 34 (tac)
+[07:23:46] 19 tRNA-Lys [781147,781222] 34 (ttt)
+[07:23:46] 20 tRNA-Lys [781369,781444] 34 (ttt)
+[07:23:46] 21 tRNA-Lys [781577,781652] 34 (ttt)
+[07:23:46] 22 tRNA-Ser c[925884,925971] 35 (gga)
+[07:23:46] 23 tRNA-Ser c[1031625,1031712] 35 (tga)
+[07:23:46] 24 tRNA-Ser c[1097565,1097652] 35 (gga)
+[07:23:46] 25 tRNA-Tyr c[1287244,1287328] 35 (gta)
+[07:23:46] 26 tRNA-Tyr c[1287538,1287622] 35 (gta)
+[07:23:46] 27 tRNA-Val [1746435,1746511] 35 (gac)
+[07:23:46] 28 tRNA-Val [1746516,1746592] 35 (gac)
+[07:23:46] 29 tRNA-Leu c[1991815,1991901] 35 (taa)
+[07:23:46] 30 tRNA-Cys c[1991914,1991987] 33 (gca)
+[07:23:46] 31 tRNA-Gly c[1992042,1992117] 34 (gcc)
+[07:23:46] 32 tRNA-Ser c[2043468,2043557] 35 (cga)
+[07:23:46] 33 tRNA-Asn [2044549,2044624] 34 (gtt)
+[07:23:46] 34 tRNA-Asn c[2058027,2058102] 34 (gtt)
+[07:23:46] 35 tRNA-Asn [2059851,2059926] 34 (gtt)
+[07:23:46] 36 tRNA-Asn [2062260,2062335] 34 (gtt)
+[07:23:46] 37 tRNA-Pro [2286211,2286287] 35 (ggg)
+[07:23:46] 38 tRNA-Arg [2466309,2466383] 34 (cct)
+[07:23:46] 39 tRNA-Ala c[2518041,2518116] 34 (ggc)
+[07:23:46] 40 tRNA-Ala c[2518156,2518231] 34 (ggc)
+[07:23:46] 41 tRNA-Val [2520931,2521006] 34 (tac)
+[07:23:46] 42 tRNA-Val [2521051,2521126] 34 (tac)
+[07:23:46] 43 tRNA-Val [2521173,2521248] 34 (tac)
+[07:23:46] 44 tRNA-Lys [2521253,2521328] 34 (ttt)
+[07:23:46] 45 tRNA-Glu c[2729369,2729444] 35 (ttc)
+[07:23:46] 46 tmRNA [2755593,2755955] 90,125 ANDENYALAA**
+[07:23:46] 47 tRNA-Met c[2785762,2785837] 34 (cat)
+[07:23:46] 48 tRNA-Arg c[2817784,2817860] 35 (acg)
+[07:23:46] 49 tRNA-Arg c[2818059,2818135] 35 (acg)
+[07:23:46] 50 tRNA-Arg c[2818198,2818274] 35 (acg)
+[07:23:46] 51 tRNA-Arg [2818458,2818529] 34 (tcg)
+[07:23:46] 52 tRNA-Arg c[2818473,2818549] 35 (acg)
+[07:23:46] 53 tRNA-Ser c[2818553,2818645] 35 (gct)
+[07:23:46] 54 tRNA-Met [2947387,2947463] 35 (cat)
+[07:23:46] 55 tRNA-Met [2947497,2947573] 35 (cat)
+[07:23:46] 56 tRNA-Met [2947607,2947683] 35 (cat)
+[07:23:46] 57 tRNA-Gly c[2998984,2999057] 33 (ccc)
+[07:23:46] 58 tRNA-Phe [3110366,3110441] 34 (gaa)
+[07:23:46] 59 tRNA-Met [3215598,3215673] 34 (cat)
+[07:23:46] 60 tRNA-Met c[3318213,3318289] 35 (cat)
+[07:23:46] 61 tRNA-Leu c[3322072,3322158] 35 (gag)
+[07:23:46] 62 tRNA-Thr c[3423580,3423655] 34 (ggt)
+[07:23:46] 63 tRNA-Ala c[3426958,3427033] 34 (tgc)
+[07:23:46] 64 tRNA-Ile c[3427076,3427152] 35 (gat)
+[07:23:46] 65 tRNA-Pro c[3708616,3708692] 35 (cgg)
+[07:23:46] 66 tRNA-SeC [3836222,3836316] 35 (tca)
+[07:23:46] 67 tRNA-Glu [3943435,3943510] 35 (ttc)
+[07:23:46] 68 tRNA-Asp [3946872,3946948] 35 (gtc)
+[07:23:46] 69 tRNA-Trp [3946957,3947032] 34 (cca)
+[07:23:46] 70 tRNA-Arg [3982375,3982451] 35 (ccg)
+[07:23:46] 71 tRNA-His [3982510,3982585] 34 (gtg)
+[07:23:46] 72 tRNA-Leu [3982606,3982692] 35 (cag)
+[07:23:46] 73 tRNA-Pro [3982735,3982811] 35 (tgg)
+[07:23:46] 74 tRNA-Ile [4037141,4037217] 35 (gat)
+[07:23:46] 75 tRNA-Ala [4037260,4037335] 34 (tgc)
+[07:23:46] 76 tRNA-Glu [4168372,4168447] 35 (ttc)
+[07:23:46] 77 tRNA-Thr [4175388,4175463] 34 (tgt)
+[07:23:46] 78 tRNA-Tyr [4175472,4175556] 35 (gta)
+[07:23:46] 79 tRNA-Gly [4175673,4175747] 34 (tcc)
+[07:23:46] 80 tRNA-Thr [4175754,4175829] 34 (ggt)
+[07:23:46] 81 tRNA-Glu [4209774,4209849] 35 (ttc)
+[07:23:46] 82 tRNA-Phe c[4362551,4362626] 34 (gaa)
+[07:23:46] 83 tRNA-Gly [4392360,4392435] 34 (gcc)
+[07:23:46] 84 tRNA-Gly [4392472,4392547] 34 (gcc)
+[07:23:46] 85 tRNA-Gly [4392583,4392658] 34 (gcc)
+[07:23:46] 86 tRNA-Leu [4496405,4496489] 35 (caa)
+[07:23:46] 87 tRNA-Leu c[4606079,4606165] 35 (cag)
+[07:23:46] 88 tRNA-Leu c[4606200,4606286] 35 (cag)
+[07:23:46] 89 tRNA-Leu c[4606315,4606401] 35 (cag)
+[07:23:46] Found 89 tRNAs
+[07:23:46] Predicting Ribosomal RNAs
+[07:23:46] Running Barrnap with 2 threads
+[07:24:11] 1 NC_000913.3 223771 16S ribosomal RNA
+[07:24:11] 2 NC_000913.3 225759 23S ribosomal RNA
+[07:24:11] 3 NC_000913.3 228758 5S ribosomal RNA
+[07:24:11] 4 NC_000913.3 2726071 5S ribosomal RNA
+[07:24:11] 5 NC_000913.3 2726281 23S ribosomal RNA
+[07:24:11] 6 NC_000913.3 2729616 16S ribosomal RNA
+[07:24:11] 7 NC_000913.3 3423425 5S ribosomal RNA
+[07:24:11] 8 NC_000913.3 3423670 5S ribosomal RNA
+[07:24:11] 9 NC_000913.3 3423880 23S ribosomal RNA
+[07:24:11] 10 NC_000913.3 3427221 16S ribosomal RNA
+[07:24:11] 11 NC_000913.3 3941808 16S ribosomal RNA
+[07:24:11] 12 NC_000913.3 3943704 23S ribosomal RNA
+[07:24:11] 13 NC_000913.3 3946702 5S ribosomal RNA
+[07:24:11] 14 NC_000913.3 4035531 16S ribosomal RNA
+[07:24:11] 15 NC_000913.3 4037519 23S ribosomal RNA
+[07:24:11] 16 NC_000913.3 4040519 5S ribosomal RNA
+[07:24:11] 17 NC_000913.3 4166659 16S ribosomal RNA
+[07:24:11] 18 NC_000913.3 4168641 23S ribosomal RNA
+[07:24:11] 19 NC_000913.3 4171639 5S ribosomal RNA
+[07:24:11] 20 NC_000913.3 4208147 16S ribosomal RNA
+[07:24:11] 21 NC_000913.3 4210043 23S ribosomal RNA
+[07:24:11] 22 NC_000913.3 4213042 5S ribosomal RNA
+[07:24:11] Found 22 rRNAs
+[07:24:11] Skipping ncRNA search, enable with --rfam if desired.
+[07:24:11] Total of 110 tRNA + rRNA features
+[07:24:11] Searching for CRISPR repeats
+Picked up JAVA_TOOL_OPTIONS: -Xlog:disable -Xlog:all=warning:stderr
+[07:24:11] CRISPR1 NC_000913.3 2877701 with 13 spacers
+[07:24:11] CRISPR2 NC_000913.3 2904014 with 7 spacers
+[07:24:11] Found 2 CRISPRs
+[07:24:11] Predicting coding sequences
+[07:24:11] Contigs total 4641652 bp, so using single mode
+[07:24:11] Running: prodigal -i ecoli_k12\/ecoli_k12\.fna -c -m -g 11 -p single -f sco -q
+[07:24:18] Excluding CDS which overlaps existing RNA (rRNA) at NC_000913.3:224958..225212 on + strand
+[07:24:20] Excluding CDS which overlaps existing RNA (tRNA) at NC_000913.3:1287065..1287631 on + strand
+[07:24:22] Excluding CDS which overlaps existing RNA (rRNA) at NC_000913.3:2727331..2727450 on - strand
+[07:24:22] Excluding CDS which overlaps existing RNA (rRNA) at NC_000913.3:2729716..2729970 on - strand
+[07:24:22] Excluding CDS which overlaps existing RNA (tRNA) at NC_000913.3:2817923..2818393 on + strand
+[07:24:22] Excluding CDS which overlaps existing RNA (tRNA) at NC_000913.3:3423503..3423826 on + strand
+[07:24:22] Excluding CDS which overlaps existing RNA (rRNA) at NC_000913.3:3427321..3427575 on - strand
+[07:24:23] Excluding CDS which overlaps existing RNA (rRNA) at NC_000913.3:3942995..3943249 on + strand
+[07:24:23] Excluding CDS which overlaps existing RNA (rRNA) at NC_000913.3:4036718..4036972 on + strand
+[07:24:23] Excluding CDS which overlaps existing RNA (rRNA) at NC_000913.3:4167846..4168100 on + strand
+[07:24:23] Excluding CDS which overlaps existing RNA (rRNA) at NC_000913.3:4170375..4170494 on + strand
+[07:24:23] Excluding CDS which overlaps existing RNA (rRNA) at NC_000913.3:4209334..4209588 on + strand
+[07:24:23] Excluding CDS which overlaps existing RNA (rRNA) at NC_000913.3:4211777..4211896 on + strand
+[07:24:24] Found 4305 CDS
+[07:24:24] Connecting features back to sequences
+[07:24:24] Not using genus-specific database. Try --usegenus to enable it.
+[07:24:24] Annotating CDS, please be patient.
+[07:24:24] Will use 2 CPUs for similarity searching.
+[07:24:25] There are still 4305 unannotated CDS left (started with 4305)
+[07:24:25] Will use blast to search against /home/vscode/brsp-env/db/kingdom/Bacteria/IS with 2 CPUs
+[07:24:25] Running: cat ecoli_k12\/ecoli_k12\.IS\.tmp\.16167\.faa | parallel --gnu --plain -j 2 --block 345144 --recstart '>' --pipe blastp -query - -db /home/vscode/brsp-env/db/kingdom/Bacteria/IS -evalue 1e-30 -qcov_hsp_perc 90 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > ecoli_k12\/ecoli_k12\.IS\.tmp\.16167\.blast 2> /dev/null
+[07:25:20] Deleting unwanted file: ecoli_k12/ecoli_k12.IS.tmp.16167.faa
+[07:25:20] Deleting unwanted file: ecoli_k12/ecoli_k12.IS.tmp.16167.blast
+[07:25:21] There are still 4229 unannotated CDS left (started with 4305)
+[07:25:21] Will use blast to search against /home/vscode/brsp-env/db/kingdom/Bacteria/AMR with 2 CPUs
+[07:25:21] Running: cat ecoli_k12\/ecoli_k12\.AMR\.tmp\.16167\.faa | parallel --gnu --plain -j 2 --block 340614 --recstart '>' --pipe blastp -query - -db /home/vscode/brsp-env/db/kingdom/Bacteria/AMR -evalue 1e-300 -qcov_hsp_perc 90 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > ecoli_k12\/ecoli_k12\.AMR\.tmp\.16167\.blast 2> /dev/null
+[07:26:50] Deleting unwanted file: ecoli_k12/ecoli_k12.AMR.tmp.16167.faa
+[07:26:50] Deleting unwanted file: ecoli_k12/ecoli_k12.AMR.tmp.16167.blast
+[07:26:51] There are still 4201 unannotated CDS left (started with 4305)
+[07:26:51] Will use blast to search against /home/vscode/brsp-env/db/kingdom/Bacteria/sprot with 2 CPUs
+[07:26:51] Running: cat ecoli_k12\/ecoli_k12\.sprot\.tmp\.16167\.faa | parallel --gnu --plain -j 2 --block 335150 --recstart '>' --pipe blastp -query - -db /home/vscode/brsp-env/db/kingdom/Bacteria/sprot -evalue 1e-09 -qcov_hsp_perc 80 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > ecoli_k12\/ecoli_k12\.sprot\.tmp\.16167\.blast 2> /dev/null
+[07:31:09] Modify product: UPF0227 protein YcfP => hypothetical protein
+[07:31:09] Modify product: Probable L,D-transpeptidase YcfS => putative L,D-transpeptidase YcfS
+[07:31:09] Modify product: Prophage tail fiber assembly protein homolog TfaE => Prophage tail fiber assembly protein TfaE
+[07:31:09] Modify product: Uncharacterized protein YdfO => putative protein YdfO
+[07:31:09] Modify product: Probable two-component-system connector protein YcgZ => putative two-component-system connector protein YcgZ
+[07:31:09] Modify product: Probable two-component-system connector protein AriR => putative two-component-system connector protein AriR
+[07:31:09] Modify product: Uncharacterized protein YmgC => putative protein YmgC
+[07:31:09] Modify product: Probable cyclic di-GMP phosphodiesterase PdeG => putative cyclic di-GMP phosphodiesterase PdeG
+[07:31:09] Modify product: Uncharacterized protein YmgD => putative protein YmgD
+[07:31:09] Modify product: UPF0757 protein YmgG => hypothetical protein
+[07:31:09] Modify product: Probable autotransporter YcgV => putative autotransporter YcgV
+[07:31:09] Modify product: UPF0225 protein YchJ => hypothetical protein
+[07:31:09] Modify product: Uncharacterized NTE family protein Rv1063c => putative NTE family protein
+[07:31:09] Modify product: UPF0056 inner membrane protein MarC => hypothetical protein
+[07:31:09] Modify product: Uncharacterized acyl-CoA thioester hydrolase HI_0827 => putative acyl-CoA thioester hydrolase
+[07:31:09] Modify product: UPF0259 membrane protein YciC => hypothetical protein
+[07:31:09] Modify product: Putative virulence-regulating protein PA2146 => Putative virulence-regulating protein
+[07:31:09] Modify product: Uncharacterized protein YciO => putative protein YciO
+[07:31:09] Modify product: Uncharacterized oxidoreductase YciK => putative oxidoreductase YciK
+[07:31:09] Modify product: Probable protease SohB => putative protease SohB
+[07:31:09] Modify product: Uncharacterized protein YciH => putative protein YciH
+[07:31:09] Modify product: UPF0509 protein YciZ => hypothetical protein
+[07:31:09] Modify product: UPF0283 membrane protein YcjF => hypothetical protein
+[07:31:09] Modify product: Uncharacterized protein YcjY => putative protein YcjY
+[07:31:09] Modify product: Probable DNA endonuclease SmrA => putative DNA endonuclease SmrA
+[07:31:09] Modify product: Uncharacterized protein YdaG => putative protein YdaG
+[07:31:10] Modify product: Prophage tail fiber assembly protein homolog TfaE => Prophage tail fiber assembly protein TfaE
+[07:31:10] Modify product: Uncharacterized protein YnaE => putative protein YnaE
+[07:31:10] Modify product: Probable phospholipid transport protein YdbH => putative phospholipid transport protein YdbH
+[07:31:10] Modify product: Uncharacterized protein YnbC => putative protein YnbC
+[07:31:10] Modify product: Uncharacterized protein YnbD => putative protein YnbD
+[07:31:10] Modify product: 23S rRNA 5-hydroxycytidine C2501 synthase => 23S rRNA 5-hydroxycytidine synthase
+[07:31:10] Modify product: Probable mRNA interferase toxin HicA => putative mRNA interferase toxin HicA
+[07:31:10] Modify product: Uncharacterized protein YdcY => putative protein YdcY
+[07:31:10] Modify product: Uncharacterized protein YncE => putative protein YncE
+[07:31:10] Modify product: Uncharacterized protein YdcD => putative protein YdcD
+[07:31:10] Modify product: Uncharacterized isomerase YddE => putative isomerase YddE
+[07:31:10] Modify product: Probable nitrate reductase molybdenum cofactor assembly chaperone NarW => putative nitrate reductase molybdenum cofactor assembly chaperone NarW
+[07:31:10] Modify product: Uncharacterized HTH-type transcriptional regulator YddM => putative HTH-type transcriptional regulator YddM
+[07:31:10] Modify product: Probable D,D-dipeptide transport ATP-binding protein DdpF => putative D,D-dipeptide transport ATP-binding protein DdpF
+[07:31:10] Modify product: Probable D,D-dipeptide transport ATP-binding protein DdpD => putative D,D-dipeptide transport ATP-binding protein DdpD
+[07:31:10] Modify product: Probable D,D-dipeptide transport system permease protein DdpC => putative D,D-dipeptide transport system permease protein DdpC
+[07:31:10] Modify product: Probable D,D-dipeptide transport system permease protein DdpB => putative D,D-dipeptide transport system permease protein DdpB
+[07:31:10] Modify product: Probable D,D-dipeptide-binding periplasmic protein DdpA => putative D,D-dipeptide-binding periplasmic protein DdpA
+[07:31:10] Modify product: Probable zinc protease PqqL => putative zinc protease PqqL
+[07:31:10] Modify product: Uncharacterized protein YddB => putative protein YddB
+[07:31:10] Modify product: Uncharacterized fimbrial-like protein YdeQ => putative fimbrial-like protein YdeQ
+[07:31:10] Modify product: UPF0056 inner membrane protein MarC => hypothetical protein
+[07:31:10] Modify product: Probable amino-acid metabolite efflux pump => putative amino-acid metabolite efflux pump
+[07:31:10] Modify product: Prophage tail fiber assembly protein homolog TfaE => Prophage tail fiber assembly protein TfaE
+[07:31:10] Modify product: Uncharacterized protein YdfO => putative protein YdfO
+[07:31:10] Modify product: Uncharacterized protein YdfR => putative protein YdfR
+[07:31:10] Modify product: Uncharacterized protein YdfB => putative protein YdfB
+[07:31:10] Modify product: UPF0060 membrane protein YnfA => hypothetical protein
+[07:31:10] Modify product: UPF0482 protein YnfB => hypothetical protein
+[07:31:10] Modify product: Uncharacterized protein YnfD => putative protein YnfD
+[07:31:10] Modify product: Probable dimethyl sulfoxide reductase chain YnfF => putative dimethyl sulfoxide reductase chain YnfF
+[07:31:10] Modify product: Uncharacterized serine protease YdgD => putative serine protease YdgD
+[07:31:10] Modify product: Glucuronide carrier protein homolog => Glucuronide carrier protein 
+[07:31:10] Modify product: Uncharacterized oxidoreductase YdgJ => putative oxidoreductase YdgJ
+[07:31:10] Modify product: Uncharacterized protein YnhF => putative protein YnhF
+[07:31:10] Modify product: Uncharacterized protein YdhT => putative protein YdhT
+[07:31:10] Modify product: Uncharacterized ferredoxin-like protein YdhX => putative ferredoxin-like protein YdhX
+[07:31:10] Modify product: Uncharacterized protein YdhW => putative protein YdhW
+[07:31:10] Modify product: Uncharacterized oxidoreductase YdhV => putative oxidoreductase YdhV
+[07:31:10] Modify product: Uncharacterized ferredoxin-like protein YdhY => putative ferredoxin-like protein YdhY
+[07:31:10] Modify product: Probable L,D-transpeptidase YnhG => putative L,D-transpeptidase YnhG
+[07:31:10] Modify product: Probable ATP-dependent transporter SufC => putative ATP-dependent transporter SufC
+[07:31:10] Modify product: Uncharacterized protein YdiE => putative protein YdiE
+[07:31:10] Modify product: Uncharacterized protein YniD => putative protein YniD
+[07:31:10] Modify product: Probable ketoamine kinase lp_1983 => putative ketoamine kinase
+[07:31:10] Modify product: Uncharacterized HTH-type transcriptional regulator YdjF => putative HTH-type transcriptional regulator YdjF
+[07:31:10] Modify product: Uncharacterized sugar kinase YdjH => putative sugar kinase YdjH
+[07:31:10] Modify product: Uncharacterized protein YdjI => putative protein YdjI
+[07:31:10] Modify product: Uncharacterized zinc-type alcohol dehydrogenase-like protein YdjJ => putative zinc-type alcohol dehydrogenase-like protein YdjJ
+[07:31:10] Modify product: UPF0229 protein YeaH => hypothetical protein
+[07:31:10] Modify product: Probable diguanylate cyclase CdgI => putative diguanylate cyclase CdgI
+[07:31:10] Modify product: Probable diguanylate cyclase DgcJ => putative diguanylate cyclase DgcJ
+[07:31:10] Modify product: Uncharacterized protein YeaR => putative protein YeaR
+[07:31:10] Modify product: Nudix hydrolase DR_1184 => Nudix hydrolase
+[07:31:10] Modify product: Probable cyclic di-GMP phosphodiesterase PdeD => putative cyclic di-GMP phosphodiesterase PdeD
+[07:31:10] Modify product: UPF0053 inner membrane protein YoaE => hypothetical protein
+[07:31:10] Modify product: UPF0266 membrane protein YobD => hypothetical protein
+[07:31:10] Modify product: Probable manganese efflux pump MntP => putative manganese efflux pump MntP
+[07:31:10] Modify product: Uncharacterized protein YebV => putative protein YebV
+[07:31:10] Modify product: Uncharacterized protein YebY => putative protein YebY
+[07:31:10] Modify product: Probable transcriptional regulatory protein YebC => putative transcriptional regulatory protein YebC
+[07:31:10] Modify product: Probable transporter YedE => putative transporter YedE
+[07:31:10] Modify product: Uncharacterized N-acetyltransferase YsnE => putative N-acetyltransferase YsnE
+[07:31:10] Modify product: Probable diguanylate cyclase DgcQ => putative diguanylate cyclase DgcQ
+[07:31:10] Modify product: Uncharacterized inner membrane transporter YedA => putative inner membrane transporter YedA
+[07:31:10] Modify product: Uncharacterized protein YedJ => putative protein YedJ
+[07:31:10] Modify product: Cytochrome b561 homolog 1 => Cytochrome b561 
+[07:31:10] Modify product: Probable transcriptional regulatory protein YeeN => putative transcriptional regulatory protein YeeN
+[07:31:10] Modify product: Probable FMN/FAD exporter YeeO => putative FMN/FAD exporter YeeO
+[07:31:10] Modify product: Probable L,D-transpeptidase ErfK/SrfK => putative L,D-transpeptidase ErfK/SrfK
+[07:31:10] Modify product: UPF0053 inner membrane protein YoaE => hypothetical protein
+[07:31:10] Modify product: Probable diguanylate cyclase DgcE => putative diguanylate cyclase DgcE
+[07:31:10] Modify product: UPF0339 protein YegP => hypothetical protein
+[07:31:10] Modify product: Uncharacterized fimbrial-like protein YehA => putative fimbrial-like protein YehA
+[07:31:10] Modify product: Probable fimbrial chaperone YehC => putative fimbrial chaperone YehC
+[07:31:10] Modify product: Uncharacterized fimbrial-like protein YehD => putative fimbrial-like protein YehD
+[07:31:10] Modify product: Uncharacterized protein YehL => putative protein YehL
+[07:31:10] Modify product: Uncharacterized lipoprotein YehR => putative lipoprotein YehR
+[07:31:10] Modify product: UPF0387 membrane protein YohO => hypothetical protein
+[07:31:10] Modify product: Uncharacterized oxidoreductase YohF => putative oxidoreductase YohF
+[07:31:10] Modify product: UPF0299 membrane protein YohJ => hypothetical protein
+[07:31:10] Modify product: Uncharacterized HTH-type transcriptional regulator YeiE => putative HTH-type transcriptional regulator YeiE
+[07:31:10] Modify product: UPF0324 inner membrane protein YeiH => hypothetical protein
+[07:31:10] Modify product: UPF0153 protein YeiW => hypothetical protein
+[07:31:10] Modify product: Probable cyclic di-GMP phosphodiesterase PdeN => putative cyclic di-GMP phosphodiesterase PdeN
+[07:31:10] Modify product: Uncharacterized protein YejA => putative protein YejA
+[07:31:10] Modify product: Uncharacterized ABC transporter ATP-binding protein YejF => putative ABC transporter ATP-binding protein YejF
+[07:31:10] Modify product: Uncharacterized protein YejG => putative protein YejG
+[07:31:10] Modify product: UPF0352 protein YejL => hypothetical protein
+[07:31:10] Modify product: Probable autotransporter YpjA => putative autotransporter YpjA
+[07:31:10] Modify product: Probable peptidoglycan glycosyltransferase FtsW => putative peptidoglycan glycosyltransferase FtsW
+[07:31:10] Modify product: UPF0231 protein YacL => hypothetical protein
+[07:31:10] Modify product: Uncharacterized ABC transporter ATP-binding protein YadG => putative ABC transporter ATP-binding protein YadG
+[07:31:10] Modify product: Uncharacterized fimbrial-like protein YadC => putative fimbrial-like protein YadC
+[07:31:10] Modify product: Uncharacterized fimbrial-like protein YadK => putative fimbrial-like protein YadK
+[07:31:10] Modify product: Uncharacterized fimbrial-like protein YadL => putative fimbrial-like protein YadL
+[07:31:10] Modify product: Uncharacterized fimbrial-like protein YadM => putative fimbrial-like protein YadM
+[07:31:10] Modify product: Probable fimbrial chaperone YadV => putative fimbrial chaperone YadV
+[07:31:10] Modify product: Uncharacterized fimbrial-like protein YadN => putative fimbrial-like protein YadN
+[07:31:10] Modify product: UPF0126 inner membrane protein YadS => hypothetical protein
+[07:31:10] Modify product: UPF0253 protein YaeP => hypothetical protein
+[07:31:10] Modify product: Uncharacterized protein YaeQ => putative protein YaeQ
+[07:31:10] Modify product: Uncharacterized methyltransferase YcgJ => putative methyltransferase YcgJ
+[07:31:10] Modify product: Uncharacterized N-acetyltransferase YafP => putative N-acetyltransferase YafP
+[07:31:10] Modify product: Peptide chain release factor homolog => Peptide chain release factor 
+[07:31:10] Modify product: UPF0758 protein => hypothetical protein
+[07:31:10] Modify product: UPF0401 protein YkfF => hypothetical protein
+[07:31:10] Modify product: Probable fimbrial chaperone EcpE => putative fimbrial chaperone EcpE
+[07:31:10] Modify product: Probable outer membrane usher protein EcpC => putative outer membrane usher protein EcpC
+[07:31:10] Modify product: Probable fimbrial chaperone EcpB => putative fimbrial chaperone EcpB
+[07:31:10] Modify product: Uncharacterized membrane protein YkgR => putative membrane protein YkgR
+[07:31:10] Modify product: Probable pyridine nucleotide-disulfide oxidoreductase RclA => putative pyridine nucleotide-disulfide oxidoreductase RclA
+[07:31:11] Modify product: Uncharacterized HTH-type transcriptional regulator YahB => putative HTH-type transcriptional regulator YahB
+[07:31:11] Modify product: Uncharacterized transporter YycB => putative transporter YycB
+[07:31:11] Modify product: Probable diguanylate cyclase DgcC => putative diguanylate cyclase DgcC
+[07:31:11] Modify product: UPF0178 protein YaiI => hypothetical protein
+[07:31:11] Modify product: Uncharacterized protein YaiA => putative protein YaiA
+[07:31:11] Modify product: Uncharacterized lipoprotein YajI => putative lipoprotein YajI
+[07:31:11] Modify product: Uncharacterized protein HI_1008 => putative protein
+[07:31:11] Modify product: Uncharacterized lipoprotein YbaY => putative lipoprotein YbaY
+[07:31:11] Modify product: Uncharacterized protein YbaA => putative protein YbaA
+[07:31:11] Modify product: Probable cyclic di-GMP phosphodiesterase PdeB => putative cyclic di-GMP phosphodiesterase PdeB
+[07:31:11] Modify product: Uncharacterized HTH-type transcriptional regulator YbaQ => putative HTH-type transcriptional regulator YbaQ
+[07:31:11] Modify product: Probable iron export ATP-binding protein FetA => putative iron export ATP-binding protein FetA
+[07:31:11] Modify product: Probable iron export permease protein FetB => putative iron export permease protein FetB
+[07:31:11] Modify product: Uncharacterized protein YbbC => putative protein YbbC
+[07:31:11] Modify product: Bifunctional protein FolD => Bifunctional protein FolD protein
+[07:31:11] Modify product: Uncharacterized fimbrial-like protein SfmA => putative fimbrial-like protein SfmA
+[07:31:11] Modify product: Probable fimbrial chaperone SfmC => putative fimbrial chaperone SfmC
+[07:31:11] Modify product: Uncharacterized fimbrial-like protein SfmH => putative fimbrial-like protein SfmH
+[07:31:11] Modify product: Uncharacterized fimbrial-like protein SfmF => putative fimbrial-like protein SfmF
+[07:31:11] Modify product: UPF0098 protein YbcL => hypothetical protein
+[07:31:11] Modify product: Uncharacterized protein YlcG => putative protein YlcG
+[07:31:11] Modify product: Uncharacterized protein YdfO => putative protein YdfO
+[07:31:11] Modify product: Uncharacterized protein YbdM => putative protein YbdM
+[07:31:11] Modify product: Uncharacterized HTH-type transcriptional regulator YbdO => putative HTH-type transcriptional regulator YbdO
+[07:31:11] Modify product: Uncharacterized HTH-type transcriptional regulator YbdO => putative HTH-type transcriptional regulator YbdO
+[07:31:11] Modify product: UPF0250 protein YbeD => hypothetical protein
+[07:31:11] Modify product: Uncharacterized lipoprotein ChiQ => putative lipoprotein ChiQ
+[07:31:11] Modify product: Uncharacterized protein YbfE => putative protein YbfE
+[07:31:11] Modify product: GTP cyclohydrolase 1 type 2 homolog => GTP cyclohydrolase 1 type 2 
+[07:31:11] Modify product: Uncharacterized fimbrial-like protein YbgD => putative fimbrial-like protein YbgD
+[07:31:11] Modify product: UPF0098 protein YbhB => hypothetical protein
+[07:31:11] Modify product: Probable multidrug ABC transporter permease YbhR => putative multidrug ABC transporter permease YbhR
+[07:31:11] Modify product: Probable multidrug ABC transporter permease YbhS => putative multidrug ABC transporter permease YbhS
+[07:31:11] Modify product: Probable multidrug ABC transporter ATP-binding protein YbhF => putative multidrug ABC transporter ATP-binding protein YbhF
+[07:31:11] Modify product: UPF0194 membrane protein YbhG => hypothetical protein
+[07:31:11] Modify product: Uncharacterized protein YbiB => putative protein YbiB
+[07:31:11] Modify product: Uncharacterized protein YbiI => putative protein YbiI
+[07:31:11] Modify product: PKHD-type hydroxylase Sbal_3634 => PKHD-type hydroxylase
+[07:31:11] Modify product: Uncharacterized protein McbA => putative protein McbA
+[07:31:11] Modify product: Probable L,D-transpeptidase YbiS => putative L,D-transpeptidase YbiS
+[07:31:11] Modify product: Probable ATP-binding protein YbiT => putative ATP-binding protein YbiT
+[07:31:11] Modify product: Uncharacterized protein YbiU => putative protein YbiU
+[07:31:11] Modify product: Probable dehydratase YbiW => putative dehydratase YbiW
+[07:31:11] Modify product: Probable cyclic di-GMP phosphodiesterase PdeI => putative cyclic di-GMP phosphodiesterase PdeI
+[07:31:11] Modify product: Uncharacterized protein YbjN => putative protein YbjN
+[07:31:11] Modify product: Uncharacterized lipoprotein YbjP => putative lipoprotein YbjP
+[07:31:11] Modify product: UPF0145 protein YbjQ => hypothetical protein
+[07:31:11] Modify product: Probable hydrolase YcaC => putative hydrolase YcaC
+[07:31:11] Modify product: Uncharacterized MFS-type transporter YcaD => putative MFS-type transporter YcaD
+[07:31:11] Modify product: UPF0434 protein YcaR => hypothetical protein
+[07:31:11] Modify product: Probable L,D-transpeptidase YcbB => putative L,D-transpeptidase YcbB
+[07:31:11] Modify product: Probable fimbrial chaperone protein ElfD => putative fimbrial chaperone protein ElfD
+[07:31:11] Modify product: Probable outer membrane usher protein ElfC => putative outer membrane usher protein ElfC
+[07:31:11] Modify product: Uncharacterized fimbrial-like protein ElfG => putative fimbrial-like protein ElfG
+[07:31:11] Modify product: Uncharacterized fimbrial-like protein YcbU => putative fimbrial-like protein YcbU
+[07:31:11] Modify product: Uncharacterized fimbrial-like protein YcbV => putative fimbrial-like protein YcbV
+[07:31:11] Modify product: Uncharacterized fimbrial chaperone YcbF => putative fimbrial chaperone YcbF
+[07:31:11] Modify product: Uncharacterized protein YcbX => putative protein YcbX
+[07:31:11] Modify product: UPF0319 protein HI_1681 => hypothetical protein
+[07:31:11] Modify product: Uncharacterized protein YccU => putative protein YccU
+[07:31:11] Modify product: Probable Ni/Fe-hydrogenase 1 B-type cytochrome subunit => putative Ni/Fe-hydrogenase 1 B-type cytochrome subunit
+[07:31:11] Modify product: Uncharacterized lipoprotein GfcB => putative lipoprotein GfcB
+[07:31:11] Modify product: Uncharacterized protein YccJ => putative protein YccJ
+[07:31:11] Modify product: Putative virulence-regulating protein PA2146 => Putative virulence-regulating protein
+[07:31:11] Modify product: Probable malonic semialdehyde reductase RutE => putative malonic semialdehyde reductase RutE
+[07:31:11] Modify product: Probable diguanylate cyclase DgcT => putative diguanylate cyclase DgcT
+[07:31:11] Modify product: Probable phosphatase YcdX => putative phosphatase YcdX
+[07:31:11] Modify product: Uncharacterized protein YmdA => putative protein YmdA
+[07:31:11] Modify product: Cytochrome b561 homolog 2 => Cytochrome b561 
+[07:31:11] Modify product: Uncharacterized protein YceO => putative protein YceO
+[07:31:11] Modify product: Uncharacterized lipoprotein YceB => putative lipoprotein YceB
+[07:31:11] Modify product: UPF0502 protein YceH => hypothetical protein
+[07:31:11] Modify product: Uncharacterized metal-dependent hydrolase YcfH => putative metal-dependent hydrolase YcfH
+[07:31:11] Modify product: Uncharacterized protein PA4490 => putative protein
+[07:31:11] Modify product: Probable autotransporter YfaL => putative autotransporter YfaL
+[07:31:11] Modify product: Uncharacterized HTH-type transcriptional regulator RhmR => putative HTH-type transcriptional regulator RhmR
+[07:31:11] Modify product: Probable 4-deoxy-4-formamido-L-arabinose-phosphoundecaprenol deformylase ArnD => putative 4-deoxy-4-formamido-L-arabinose-phosphoundecaprenol deformylase ArnD
+[07:31:11] Modify product: Probable 4-amino-4-deoxy-L-arabinose-phosphoundecaprenol flippase subunit ArnE => putative 4-amino-4-deoxy-L-arabinose-phosphoundecaprenol flippase subunit ArnE
+[07:31:11] Modify product: Probable 4-amino-4-deoxy-L-arabinose-phosphoundecaprenol flippase subunit ArnF => putative 4-amino-4-deoxy-L-arabinose-phosphoundecaprenol flippase subunit ArnF
+[07:31:11] Modify product: Probable HTH-type transcriptional regulator LrhA => putative HTH-type transcriptional regulator LrhA
+[07:31:11] Modify product: UPF0304 protein YfbU => hypothetical protein
+[07:31:11] Modify product: UPF0208 membrane protein YfbV => hypothetical protein
+[07:31:11] Modify product: Uncharacterized Nudix hydrolase YfcD => putative Nudix hydrolase YfcD
+[07:31:11] Modify product: Epimerase family protein SA0724 => Epimerase family protein
+[07:31:11] Modify product: Uncharacterized MFS-type transporter YfcJ => putative MFS-type transporter YfcJ
+[07:31:11] Modify product: Probable membrane transporter protein YfcA => putative membrane transporter protein YfcA
+[07:31:11] Modify product: Uncharacterized protein YfcO => putative protein YfcO
+[07:31:11] Modify product: Uncharacterized fimbrial-like protein YfcP => putative fimbrial-like protein YfcP
+[07:31:11] Modify product: Uncharacterized fimbrial-like protein YfcQ => putative fimbrial-like protein YfcQ
+[07:31:11] Modify product: Uncharacterized fimbrial-like protein YfcR => putative fimbrial-like protein YfcR
+[07:31:11] Modify product: Probable fimbrial chaperone YfcS => putative fimbrial chaperone YfcS
+[07:31:11] Modify product: Uncharacterized fimbrial-like protein YfcV => putative fimbrial-like protein YfcV
+[07:31:11] Modify product: UPF0381 protein YiiS => hypothetical protein
+[07:31:11] Modify product: Prophage bactoprenol glucosyl transferase homolog => Prophage bactoprenol glucosyl transferase 
+[07:31:11] Modify product: Prophage tail fiber assembly protein homolog TfaE => Prophage tail fiber assembly protein TfaE
+[07:31:11] Modify product: Probable multidrug resistance protein EmrY => putative multidrug resistance protein EmrY
+[07:31:11] Modify product: Probable multidrug resistance protein EmrK => putative multidrug resistance protein EmrK
+[07:31:11] Modify product: Probable cyclic di-GMP phosphodiesterase PdeA => putative cyclic di-GMP phosphodiesterase PdeA
+[07:31:11] Modify product: Uncharacterized protein YfeY => putative protein YfeY
+[07:31:11] Modify product: Probable ethanolamine permease EutH => putative ethanolamine permease EutH
+[07:31:11] Modify product: Probable alcohol dehydrogenase EutG => putative alcohol dehydrogenase EutG
+[07:31:11] Modify product: Probable acetate kinase EutP => putative acetate kinase EutP
+[07:31:11] Modify product: Uncharacterized protein Rv2575 => putative protein
+[07:31:11] Modify product: Uncharacterized protein YfgD => putative protein YfgD
+[07:31:11] Modify product: Uncharacterized protein YfgJ => putative protein YfgJ
+[07:31:12] Modify product: Uncharacterized protein Rv2307c => putative protein
+[07:31:12] Modify product: Probable 3-phenylpropionic acid transporter => putative 3-phenylpropionic acid transporter
+[07:31:12] Modify product: Uncharacterized protein YphB => putative protein YphB
+[07:31:12] Modify product: Uncharacterized tRNA/rRNA methyltransferase YfiF => putative tRNA/rRNA methyltransferase YfiF
+[07:31:12] Modify product: UPF0053 inner membrane protein YfjD => hypothetical protein
+[07:31:12] Modify product: UPF0125 protein RatB => hypothetical protein
+[07:31:12] Modify product: Probable autotransporter YpjA => putative autotransporter YpjA
+[07:31:12] Modify product: Uncharacterized protein YgaM => putative protein YgaM
+[07:31:12] Modify product: Probable transporter SCO4007 => putative transporter
+[07:31:12] Modify product: Probable transporter SCO4007 => putative transporter
+[07:31:12] Modify product: Uncharacterized protein YgcP => putative protein YgcP
+[07:31:12] Modify product: Uncharacterized protein YqcG => putative protein YqcG
+[07:31:12] Modify product: Probable galactarate/D-glucarate transporter GudP => putative galactarate/D-glucarate transporter GudP
+[07:31:12] Modify product: Uncharacterized protein YqcC => putative protein YqcC
+[07:31:12] Modify product: Uncharacterized HTH-type transcriptional regulator YdjF => putative HTH-type transcriptional regulator YdjF
+[07:31:12] Modify product: UPF0382 inner membrane protein YgdD => hypothetical protein
+[07:31:12] Modify product: Uncharacterized lipoprotein YgdR => putative lipoprotein YgdR
+[07:31:12] Modify product: UPF0053 inner membrane protein YgdQ => hypothetical protein
+[07:31:12] Modify product: Uncharacterized lipoprotein YgdR => putative lipoprotein YgdR
+[07:31:12] Modify product: Uncharacterized response regulatory protein YgeK => putative response regulatory protein YgeK
+[07:31:12] Modify product: Uncharacterized protein YqfG => putative protein YqfG
+[07:31:12] Modify product: UPF0073 inner membrane protein YqfA => hypothetical protein
+[07:31:12] Modify product: Uncharacterized oxidoreductase YgfF => putative oxidoreductase YgfF
+[07:31:12] Modify product: UPF0149 protein HI_0817 => hypothetical protein
+[07:31:12] Modify product: UPF0301 protein YqgE => hypothetical protein
+[07:31:12] Modify product: Uncharacterized protein YggR => putative protein YggR
+[07:31:12] Modify product: UPF0235 protein YggU => hypothetical protein
+[07:31:12] Modify product: Uncharacterized protein HI_0341 => putative protein
+[07:31:12] Modify product: Probable Fe(2+)-trafficking protein => putative Fe(2+)-trafficking protein
+[07:31:12] Modify product: Probable Ni/Fe-hydrogenase 2 b-type cytochrome subunit => putative Ni/Fe-hydrogenase 2 b-type cytochrome subunit
+[07:31:12] Modify product: Uncharacterized oxidoreductase YghA => putative oxidoreductase YghA
+[07:31:12] Modify product: Probable deoxycholate-binding periplasmic protein YgiS => putative deoxycholate-binding periplasmic protein YgiS
+[07:31:12] Modify product: Probable HTH-type transcriptional regulator STM3175 => putative HTH-type transcriptional regulator
+[07:31:12] Modify product: Probable quinol monooxygenase YgiN => putative quinol monooxygenase YgiN
+[07:31:12] Modify product: Uncharacterized fimbrial-like protein YbgD => putative fimbrial-like protein YbgD
+[07:31:12] Modify product: Probable glycerol-3-phosphate acyltransferase => putative glycerol-3-phosphate acyltransferase
+[07:31:12] Modify product: Uncharacterized protein YqjD => putative protein YqjD
+[07:31:12] Modify product: UPF0597 protein YhaM => hypothetical protein
+[07:31:12] Modify product: Probable serine transporter => putative serine transporter
+[07:31:12] Modify product: Probable galactarate/D-glucarate transporter GarP => putative galactarate/D-glucarate transporter GarP
+[07:31:12] Modify product: Uncharacterized fimbrial-like protein YraH => putative fimbrial-like protein YraH
+[07:31:12] Modify product: Probable fimbrial chaperone YraI => putative fimbrial chaperone YraI
+[07:31:12] Modify product: Uncharacterized fimbrial-like protein YraK => putative fimbrial-like protein YraK
+[07:31:12] Modify product: UPF0213 protein BH0048 => hypothetical protein
+[07:31:12] Modify product: Uncharacterized inner membrane transporter YhbE => putative inner membrane transporter YhbE
+[07:31:12] Modify product: Uncharacterized protein YrbL => putative protein YrbL
+[07:31:12] Modify product: Uncharacterized protein YhcO => putative protein YhcO
+[07:31:12] Modify product: Probable acrylyl-CoA reductase AcuI => putative acrylyl-CoA reductase AcuI
+[07:31:12] Modify product: Uncharacterized membrane protein YhdT => putative membrane protein YhdT
+[07:31:12] Modify product: Probable bifunctional chitinase/lysozyme => putative bifunctional chitinase/lysozyme
+[07:31:12] Modify product: Protein SlyX homolog => Protein SlyX 
+[07:31:12] Modify product: Probable ATP-binding protein YheS => putative ATP-binding protein YheS
+[07:31:12] Modify product: UPF0270 protein PA3463 => hypothetical protein
+[07:31:12] Modify product: Probable protein adenylyltransferase Fic => putative protein adenylyltransferase Fic
+[07:31:12] Modify product: Uncharacterized protein YhfG => putative protein YhfG
+[07:31:12] Modify product: Probable fructoselysine/psicoselysine transporter FrlA => putative fructoselysine/psicoselysine transporter FrlA
+[07:31:12] Modify product: Probable fructoselysine utilization operon transcriptional repressor => putative fructoselysine utilization operon transcriptional repressor
+[07:31:12] Modify product: Uncharacterized protein YhfS => putative protein YhfS
+[07:31:12] Modify product: Uncharacterized protein YhfX => putative protein YhfX
+[07:31:12] Modify product: Putative membrane protein IgaA homolog => Putative membrane protein IgaA 
+[07:31:12] Modify product: Probable [Fe-S]-dependent transcriptional repressor FeoC => putative [Fe-S]-dependent transcriptional repressor FeoC
+[07:31:12] Modify product: UPF0056 inner membrane protein YhgN => hypothetical protein
+[07:31:12] Modify product: Uncharacterized oxidoreductase YhhX => putative oxidoreductase YhhX
+[07:31:12] Modify product: Uncharacterized protein YhhA => putative protein YhhA
+[07:31:12] Modify product: Uncharacterized MFS-type transporter YhhS => putative MFS-type transporter YhhS
+[07:31:12] Modify product: HTH-type transcriptional regulator XC_2801 => HTH-type transcriptional regulator
+[07:31:12] Modify product: Probable cyclic di-GMP phosphodiesterase PdeK => putative cyclic di-GMP phosphodiesterase PdeK
+[07:31:12] Modify product: Uncharacterized MFS-type transporter YhjX => putative MFS-type transporter YhjX
+[07:31:12] Modify product: Probable lipoprotein YiaD => putative lipoprotein YiaD
+[07:31:12] Modify product: Uncharacterized GST-like protein YibF => putative GST-like protein YibF
+[07:31:12] Modify product: Uncharacterized protein YibL => putative protein YibL
+[07:31:12] Modify product: Uncharacterized protein YibN => putative protein YibN
+[07:31:12] Modify product: UPF0758 protein YsxA => hypothetical protein
+[07:31:12] Modify product: UPF0126 inner membrane protein YicG => hypothetical protein
+[07:31:12] Modify product: Uncharacterized inner membrane transporter YicL => putative inner membrane transporter YicL
+[07:31:12] Modify product: Uncharacterized symporter YidK => putative symporter YidK
+[07:31:13] Modify product: UPF0167 protein CbrC => hypothetical protein
+[07:31:13] Modify product: Probable transport protein HsrA => putative transport protein HsrA
+[07:31:13] Modify product: Probable ECA polymerase => putative ECA polymerase
+[07:31:13] Modify product: Probable protein kinase UbiB => putative protein kinase UbiB
+[07:31:13] Modify product: Probable GTP-binding protein EngB => putative GTP-binding protein EngB
+[07:31:13] Modify product: Uncharacterized protein YshB => putative protein YshB
+[07:31:13] Modify product: Uncharacterized protein YihR => putative protein YihR
+[07:31:13] Modify product: UPF0761 membrane protein YihY => hypothetical protein
+[07:31:13] Modify product: Probable acyltransferase FabY => putative acyltransferase FabY
+[07:31:13] Modify product: UPF0381 protein YiiS => hypothetical protein
+[07:31:13] Modify product: Probable cystine transporter YijE => putative cystine transporter YijE
+[07:31:13] Modify product: Probable dehydratase PflD => putative dehydratase PflD
+[07:31:13] Modify product: Uncharacterized protein HI_0431 => putative protein
+[07:31:13] Modify product: Uncharacterized lipoprotein GfcB => putative lipoprotein GfcB
+[07:31:13] Modify product: UPF0337 protein YjbJ => hypothetical protein
+[07:31:13] Modify product: Uncharacterized protein YjbR => putative protein YjbR
+[07:31:13] Modify product: Probable cyclic di-GMP phosphodiesterase PdeC => putative cyclic di-GMP phosphodiesterase PdeC
+[07:31:13] Modify product: Uncharacterized ferredoxin-like protein YdhX => putative ferredoxin-like protein YdhX
+[07:31:13] Modify product: Probable transcriptional regulator PhnF => putative transcriptional regulator PhnF
+[07:31:13] Modify product: Uncharacterized protein YjdJ => putative protein YjdJ
+[07:31:13] Modify product: UPF0716 protein FxsA => hypothetical protein
+[07:31:13] Modify product: UPF0719 inner membrane protein YjfL => hypothetical protein
+[07:31:13] Modify product: Probable L-ascorbate-6-phosphate lactonase UlaG => putative L-ascorbate-6-phosphate lactonase UlaG
+[07:31:13] Modify product: Uncharacterized protein YtfJ => putative protein YtfJ
+[07:31:13] Modify product: Uncharacterized protein YjgL => putative protein YjgL
+[07:31:13] Modify product: Uncharacterized protein YthA => putative protein YthA
+[07:31:13] Modify product: Probable 2-dehydro-3-deoxy-D-pentonate aldolase YjhH => putative 2-dehydro-3-deoxy-D-pentonate aldolase YjhH
+[07:31:13] Modify product: Uncharacterized protein YjhP => putative protein YjhP
+[07:31:13] Modify product: Probable 9-O-acetyl-N-acetylneuraminic acid deacetylase => putative 9-O-acetyl-N-acetylneuraminic acid deacetylase
+[07:31:13] Modify product: Probable RNA 2'-phosphotransferase => putative RNA 2'-phosphotransferase
+[07:31:13] Modify product: Uncharacterized protein YjiK => putative protein YjiK
+[07:31:13] Modify product: Probable L-galactonate transporter => putative L-galactonate transporter
+[07:31:13] Modify product: Probable HTH-type transcriptional regulator LgoR => putative HTH-type transcriptional regulator LgoR
+[07:31:13] Modify product: Probable succinate transporter subunit YjjB => putative succinate transporter subunit YjjB
+[07:31:13] Modify product: Probable succinate transporter subunit YjjP => putative succinate transporter subunit YjjP
+[07:31:13] Modify product: Uncharacterized metal-dependent hydrolase YjjV => putative metal-dependent hydrolase YjjV
+[07:31:13] Modify product: Uncharacterized protein YjjI => putative protein YjjI
+[07:31:13] Modify product: Probable inner membrane protein Smp => putative inner membrane protein Smp
+[07:31:13] Cleaned 357 /product names
+[07:31:13] Deleting unwanted file: ecoli_k12/ecoli_k12.sprot.tmp.16167.faa
+[07:31:13] Deleting unwanted file: ecoli_k12/ecoli_k12.sprot.tmp.16167.blast
+[07:31:13] There are still 647 unannotated CDS left (started with 4305)
+[07:31:13] Will use hmmer3 to search against /home/vscode/brsp-env/db/hmm/HAMAP.hmm with 2 CPUs
+[07:31:13] Running: cat ecoli_k12\/ecoli_k12\.HAMAP\.hmm\.tmp\.16167\.faa | parallel --gnu --plain -j 2 --block 36160 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/vscode/brsp-env/db/hmm/HAMAP.hmm /dev/stdin > ecoli_k12\/ecoli_k12\.HAMAP\.hmm\.tmp\.16167\.hmmer3 2> /dev/null
+[07:31:40] Deleting unwanted file: ecoli_k12/ecoli_k12.HAMAP.hmm.tmp.16167.faa
+[07:31:40] Deleting unwanted file: ecoli_k12/ecoli_k12.HAMAP.hmm.tmp.16167.hmmer3
+[07:31:40] Labelling remaining 608 proteins as 'hypothetical protein'
+[07:31:40] Possible /pseudo 'IS1 family transposase IS1A' at NC_000913.3 position 20233
+[07:31:40] Possible /pseudo 'IS1 family transposase IS1A' at NC_000913.3 position 258345
+[07:31:40] Possible /pseudo 'Deaminated glutathione amidase' at NC_000913.3 position 658255
+[07:31:40] Possible /pseudo 'ISAs1 family transposase ISEc1' at NC_000913.3 position 736918
+[07:31:40] Possible /pseudo 'IS1 family transposase IS1D' at NC_000913.3 position 1050153
+[07:31:40] Possible /pseudo 'Ferrous iron permease EfeU' at NC_000913.3 position 1081466
+[07:31:40] Possible /pseudo 'Small toxic polypeptide LdrA' at NC_000913.3 position 1269703
+[07:31:40] Possible /pseudo 'Small toxic polypeptide LdrA' at NC_000913.3 position 1270238
+[07:31:40] Possible /pseudo 'Glyceraldehyde-3-phosphate dehydrogenase' at NC_000913.3 position 1490597
+[07:31:40] Possible /pseudo 'Formate dehydrogenase, nitrate-inducible, major subunit' at NC_000913.3 position 1548037
+[07:31:40] Possible /pseudo 'IS1 family transposase IS1A' at NC_000913.3 position 1978940
+[07:31:40] Possible /pseudo 'PTS system galactitol-specific EIIC component' at NC_000913.3 position 2173343
+[07:31:40] Possible /pseudo 'Outer membrane usher protein PapC' at NC_000913.3 position 2453265
+[07:31:40] Possible /pseudo 'Arsenical pump membrane protein' at NC_000913.3 position 2772836
+[07:31:40] Possible /pseudo 'putative transporter' at NC_000913.3 position 2808576
+[07:31:40] Possible /pseudo 'IS1 family transposase IS1A' at NC_000913.3 position 3583803
+[07:31:40] Possible /pseudo '6-phospho-alpha-glucosidase' at NC_000913.3 position 3861349
+[07:31:40] Possible /pseudo 'Acetolactate synthase isozyme 2 large subunit' at NC_000913.3 position 3951668
+[07:31:40] Possible /pseudo 'Putative 2,3-dihydroxypropane-1-sulfonate exporter' at NC_000913.3 position 4065809
+[07:31:40] Possible /pseudo 'Formate dehydrogenase-O major subunit' at NC_000913.3 position 4085235
+[07:31:40] Possible /pseudo 'Formate dehydrogenase H' at NC_000913.3 position 4298947
+[07:31:40] Possible /pseudo 'ISKra4 family transposase ISCep1' at NC_000913.3 position 4542037
+[07:31:40] Found 3331 unique /gene codes.
+[07:31:40] Fixed 2 duplicate /gene - fdnG_1 fdnG_2
+[07:31:40] Fixed 2 duplicate /gene - dnaK_1 dnaK_2
+[07:31:40] Fixed 2 duplicate /gene - yfjZ_1 yfjZ_2
+[07:31:40] Fixed 2 duplicate /gene - ybdO_1 ybdO_2
+[07:31:40] Fixed 2 duplicate /gene - dapH_1 dapH_2
+[07:31:40] Fixed 2 duplicate /gene - hcaR_1 hcaR_2
+[07:31:40] Fixed 2 duplicate /gene - bglH_1 bglH_2
+[07:31:40] Fixed 2 duplicate /gene - mlc_1 mlc_2
+[07:31:40] Fixed 2 duplicate /gene - chuR_1 chuR_2
+[07:31:40] Fixed 3 duplicate /gene - ldrA_1 ldrA_2 ldrA_3
+[07:31:40] Fixed 2 duplicate /gene - ilvG_1 ilvG_2
+[07:31:40] Fixed 2 duplicate /gene - ypjA_1 ypjA_2
+[07:31:40] Fixed 2 duplicate /gene - fdhF_1 fdhF_2
+[07:31:40] Fixed 2 duplicate /gene - cysE_1 cysE_2
+[07:31:40] Fixed 2 duplicate /gene - azoR_1 azoR_2
+[07:31:40] Fixed 2 duplicate /gene - ydjZ_1 ydjZ_2
+[07:31:40] Fixed 2 duplicate /gene - ttdT_1 ttdT_2
+[07:31:40] Fixed 2 duplicate /gene - kdgK_1 kdgK_2
+[07:31:40] Fixed 2 duplicate /gene - intQ_1 intQ_2
+[07:31:40] Fixed 2 duplicate /gene - xerC_1 xerC_2
+[07:31:40] Fixed 2 duplicate /gene - ccmF_1 ccmF_2
+[07:31:40] Fixed 2 duplicate /gene - yiaW_1 yiaW_2
+[07:31:40] Fixed 2 duplicate /gene - caiA_1 caiA_2
+[07:31:40] Fixed 2 duplicate /gene - nuoL_1 nuoL_2
+[07:31:40] Fixed 2 duplicate /gene - fixA_1 fixA_2
+[07:31:40] Fixed 2 duplicate /gene - deoB_1 deoB_2
+[07:31:40] Fixed 2 duplicate /gene - mipA_1 mipA_2
+[07:31:40] Fixed 2 duplicate /gene - ridA_1 ridA_2
+[07:31:40] Fixed 2 duplicate /gene - nagB_1 nagB_2
+[07:31:40] Fixed 2 duplicate /gene - icd_1 icd_2
+[07:31:40] Fixed 2 duplicate /gene - bhsA_1 bhsA_2
+[07:31:40] Fixed 2 duplicate /gene - cusC_1 cusC_2
+[07:31:40] Fixed 2 duplicate /gene - kduD_1 kduD_2
+[07:31:40] Fixed 2 duplicate /gene - fimF_1 fimF_2
+[07:31:40] Fixed 2 duplicate /gene - lsrK_1 lsrK_2
+[07:31:40] Fixed 2 duplicate /gene - wza_1 wza_2
+[07:31:40] Fixed 2 duplicate /gene - narL_1 narL_2
+[07:31:40] Fixed 2 duplicate /gene - rbsA_1 rbsA_2
+[07:31:40] Fixed 2 duplicate /gene - aaeB_1 aaeB_2
+[07:31:40] Fixed 2 duplicate /gene - ssuC_1 ssuC_2
+[07:31:40] Fixed 2 duplicate /gene - murR_1 murR_2
+[07:31:40] Fixed 2 duplicate /gene - fimG_1 fimG_2
+[07:31:40] Fixed 2 duplicate /gene - ydhX_1 ydhX_2
+[07:31:40] Fixed 2 duplicate /gene - aglB_1 aglB_2
+[07:31:40] Fixed 2 duplicate /gene - ygcS_1 ygcS_2
+[07:31:40] Fixed 2 duplicate /gene - fryB_1 fryB_2
+[07:31:40] Fixed 2 duplicate /gene - mtlA_1 mtlA_2
+[07:31:40] Fixed 2 duplicate /gene - cspG_1 cspG_2
+[07:31:40] Fixed 2 duplicate /gene - idnT_1 idnT_2
+[07:31:40] Fixed 2 duplicate /gene - rhtC_1 rhtC_2
+[07:31:40] Fixed 2 duplicate /gene - dnaC_1 dnaC_2
+[07:31:40] Fixed 2 duplicate /gene - hycF_1 hycF_2
+[07:31:40] Fixed 2 duplicate /gene - por_1 por_2
+[07:31:40] Fixed 4 duplicate /gene - rhaR_1 rhaR_2 rhaR_3 rhaR_4
+[07:31:40] Fixed 2 duplicate /gene - hycG_1 hycG_2
+[07:31:40] Fixed 2 duplicate /gene - icsA_1 icsA_2
+[07:31:40] Fixed 2 duplicate /gene - gnsA_1 gnsA_2
+[07:31:40] Fixed 2 duplicate /gene - intA_1 intA_2
+[07:31:40] Fixed 2 duplicate /gene - leuC_1 leuC_2
+[07:31:40] Fixed 2 duplicate /gene - wbbL_1 wbbL_2
+[07:31:40] Fixed 2 duplicate /gene - acrR_1 acrR_2
+[07:31:40] Fixed 2 duplicate /gene - ygdR_1 ygdR_2
+[07:31:40] Fixed 2 duplicate /gene - atoB_1 atoB_2
+[07:31:40] Fixed 3 duplicate /gene - ydfO_1 ydfO_2 ydfO_3
+[07:31:40] Fixed 2 duplicate /gene - ydjF_1 ydjF_2
+[07:31:40] Fixed 3 duplicate /gene - rhsC_1 rhsC_2 rhsC_3
+[07:31:40] Fixed 2 duplicate /gene - gltC_1 gltC_2
+[07:31:40] Fixed 2 duplicate /gene - ydjE_1 ydjE_2
+[07:31:40] Fixed 2 duplicate /gene - adiY_1 adiY_2
+[07:31:40] Fixed 2 duplicate /gene - ybeM_1 ybeM_2
+[07:31:40] Fixed 2 duplicate /gene - intS_1 intS_2
+[07:31:40] Fixed 2 duplicate /gene - aspT_1 aspT_2
+[07:31:40] Fixed 2 duplicate /gene - papD_1 papD_2
+[07:31:40] Fixed 4 duplicate /gene - rhaS_1 rhaS_2 rhaS_3 rhaS_4
+[07:31:40] Fixed 2 duplicate /gene - gntR_1 gntR_2
+[07:31:40] Fixed 2 duplicate /gene - gapA_1 gapA_2
+[07:31:40] Fixed 2 duplicate /gene - hokC_1 hokC_2
+[07:31:40] Fixed 2 duplicate /gene - nlpD_1 nlpD_2
+[07:31:40] Fixed 2 duplicate /gene - gfcB_1 gfcB_2
+[07:31:40] Fixed 2 duplicate /gene - dmlR_1 dmlR_2
+[07:31:40] Fixed 2 duplicate /gene - gltF_1 gltF_2
+[07:31:40] Fixed 2 duplicate /gene - btuD_1 btuD_2
+[07:31:40] Fixed 2 duplicate /gene - manZ_1 manZ_2
+[07:31:40] Fixed 2 duplicate /gene - yraJ_1 yraJ_2
+[07:31:40] Fixed 3 duplicate /gene - fruA_1 fruA_2 fruA_3
+[07:31:40] Fixed 2 duplicate /gene - nohA_1 nohA_2
+[07:31:40] Fixed 2 duplicate /gene - psuK_1 psuK_2
+[07:31:40] Fixed 2 duplicate /gene - dadA_1 dadA_2
+[07:31:40] Fixed 2 duplicate /gene - lexA_1 lexA_2
+[07:31:40] Fixed 2 duplicate /gene - argE_1 argE_2
+[07:31:40] Fixed 2 duplicate /gene - bioD1_1 bioD1_2
+[07:31:40] Fixed 2 duplicate /gene - xdhA_1 xdhA_2
+[07:31:40] Fixed 2 duplicate /gene - yhaJ_1 yhaJ_2
+[07:31:40] Fixed 3 duplicate /gene - malP_1 malP_2 malP_3
+[07:31:40] Fixed 2 duplicate /gene - allF_1 allF_2
+[07:31:40] Fixed 2 duplicate /gene - lldR_1 lldR_2
+[07:31:40] Fixed 2 duplicate /gene - rrrD_1 rrrD_2
+[07:31:40] Fixed 2 duplicate /gene - allG_1 allG_2
+[07:31:40] Fixed 3 duplicate /gene - era_1 era_2 era_3
+[07:31:40] Fixed 2 duplicate /gene - yhhT_1 yhhT_2
+[07:31:40] Fixed 2 duplicate /gene - ugpC_1 ugpC_2
+[07:31:40] Fixed 2 duplicate /gene - ftnA_1 ftnA_2
+[07:31:40] Fixed 2 duplicate /gene - topA_1 topA_2
+[07:31:40] Fixed 2 duplicate /gene - dmsC_1 dmsC_2
+[07:31:40] Fixed 3 duplicate /gene - pncC_1 pncC_2 pncC_3
+[07:31:40] Fixed 2 duplicate /gene - yibA_1 yibA_2
+[07:31:40] Fixed 3 duplicate /gene - gatC_1 gatC_2 gatC_3
+[07:31:40] Fixed 2 duplicate /gene - dgoR_1 dgoR_2
+[07:31:40] Fixed 3 duplicate /gene - cynR_1 cynR_2 cynR_3
+[07:31:40] Fixed 2 duplicate /gene - ompN_1 ompN_2
+[07:31:40] Fixed 2 duplicate /gene - glnQ_1 glnQ_2
+[07:31:40] Fixed 3 duplicate /gene - fixX_1 fixX_2 fixX_3
+[07:31:40] Fixed 2 duplicate /gene - aaeA_1 aaeA_2
+[07:31:40] Fixed 4 duplicate /gene - papC_1 papC_2 papC_3 papC_4
+[07:31:40] Fixed 2 duplicate /gene - fdnH_1 fdnH_2
+[07:31:40] Fixed 2 duplicate /gene - flhA_1 flhA_2
+[07:31:40] Fixed 2 duplicate /gene - mngR_1 mngR_2
+[07:31:40] Fixed 2 duplicate /gene - talB_1 talB_2
+[07:31:40] Fixed 2 duplicate /gene - rhsD_1 rhsD_2
+[07:31:40] Fixed 2 duplicate /gene - nanQ_1 nanQ_2
+[07:31:40] Fixed 2 duplicate /gene - ybgD_1 ybgD_2
+[07:31:40] Fixed 2 duplicate /gene - tmk_1 tmk_2
+[07:31:40] Fixed 2 duplicate /gene - ccmH_1 ccmH_2
+[07:31:40] Fixed 5 duplicate /gene - srlR_1 srlR_2 srlR_3 srlR_4 srlR_5
+[07:31:40] Fixed 4 duplicate /gene - tfaE_1 tfaE_2 tfaE_3 tfaE_4
+[07:31:40] Fixed 2 duplicate /gene - kdgR_1 kdgR_2
+[07:31:40] Fixed 2 duplicate /gene - ygiW_1 ygiW_2
+[07:31:40] Fixed 2 duplicate /gene - deoR_1 deoR_2
+[07:31:40] Fixed 2 duplicate /gene - ydgA_1 ydgA_2
+[07:31:40] Fixed 2 duplicate /gene - pdhR_1 pdhR_2
+[07:31:40] Fixed 2 duplicate /gene - fixB_1 fixB_2
+[07:31:40] Fixed 2 duplicate /gene - gstB_1 gstB_2
+[07:31:40] Fixed 2 duplicate /gene - rbsC_1 rbsC_2
+[07:31:40] Fixed 2 duplicate /gene - klcA_1 klcA_2
+[07:31:40] Fixed 2 duplicate /gene - potA_1 potA_2
+[07:31:40] Fixed 3 duplicate /gene - arnC_1 arnC_2 arnC_3
+[07:31:40] Fixed 2 duplicate /gene - ulaE_1 ulaE_2
+[07:31:40] Fixed 2 duplicate /gene - fdoG_1 fdoG_2
+[07:31:40] Fixed 2 duplicate /gene - rpe_1 rpe_2
+[07:31:40] Fixed 3 duplicate /gene - arsB_1 arsB_2 arsB_3
+[07:31:40] Fixed 3 duplicate /gene - norR_1 norR_2 norR_3
+[07:31:40] Fixed 2 duplicate /gene - slp_1 slp_2
+[07:31:40] Fixed 2 duplicate /gene - yihP_1 yihP_2
+[07:31:40] Fixed 2 duplicate /gene - sapB_1 sapB_2
+[07:31:40] Fixed 2 duplicate /gene - mglA_1 mglA_2
+[07:31:40] Fixed 2 duplicate /gene - acs_1 acs_2
+[07:31:40] Fixed 2 duplicate /gene - xerD_1 xerD_2
+[07:31:40] Fixed 2 duplicate /gene - lolD_1 lolD_2
+[07:31:40] Fixed 2 duplicate /gene - opgE_1 opgE_2
+[07:31:40] Fixed 2 duplicate /gene - gntK_1 gntK_2
+[07:31:40] Fixed 2 duplicate /gene - tsaR_1 tsaR_2
+[07:31:40] Fixed 2 duplicate /gene - fryA_1 fryA_2
+[07:31:40] Fixed 2 duplicate /gene - efeU_1 efeU_2
+[07:31:40] Fixed 2 duplicate /gene - btuB_1 btuB_2
+[07:31:40] Fixed 2 duplicate /gene - bioC_1 bioC_2
+[07:31:40] Fixed 2 duplicate /gene - islB_1 islB_2
+[07:31:40] Fixed 4 duplicate /gene - aegA_1 aegA_2 aegA_3 aegA_4
+[07:31:40] Fixed 2 duplicate /gene - lapB_1 lapB_2
+[07:31:40] Fixed 2 duplicate /gene - coaA_1 coaA_2
+[07:31:40] Fixed 2 duplicate /gene - oxyR_1 oxyR_2
+[07:31:40] Fixed 2 duplicate /gene - lpxD_1 lpxD_2
+[07:31:40] Fixed 2 duplicate /gene - ompC_1 ompC_2
+[07:31:40] Fixed 2 duplicate /gene - mepS_1 mepS_2
+[07:31:40] Fixed 2 duplicate /gene - ysdC_1 ysdC_2
+[07:31:40] Fixed 2 duplicate /gene - sgrR_1 sgrR_2
+[07:31:40] Fixed 2 duplicate /gene - pspB_1 pspB_2
+[07:31:40] Fixed 2 duplicate /gene - melR_1 melR_2
+[07:31:40] Fixed 2 duplicate /gene - gatB_1 gatB_2
+[07:31:40] Fixed 2 duplicate /gene - yrdA_1 yrdA_2
+[07:31:40] Fixed 2 duplicate /gene - kefC_1 kefC_2
+[07:31:40] Fixed 2 duplicate /gene - dmsB_1 dmsB_2
+[07:31:40] Fixed 2 duplicate /gene - caiT_1 caiT_2
+[07:31:40] Fixed 2 duplicate /gene - lon_1 lon_2
+[07:31:40] Fixed 2 duplicate /gene - lptB_1 lptB_2
+[07:31:40] Fixed 2 duplicate /gene - trmL_1 trmL_2
+[07:31:40] Fixed 3 duplicate /gene - acrB_1 acrB_2 acrB_3
+[07:31:40] Fixed 2 duplicate /gene - agaC_1 agaC_2
+[07:31:40] Fixed 2 duplicate /gene - pgrR_1 pgrR_2
+[07:31:40] Fixed 178 colliding /gene names.
+[07:31:40] Adding /locus_tag identifiers
+[07:31:40] Assigned 4416 locus_tags to CDS and RNA features.
+[07:31:40] Writing outputs to ecoli_k12/
+[07:31:42] Generating annotation statistics file
+[07:31:42] Generating Genbank and Sequin files
+[07:31:42] Running: tbl2asn -V b -a r10k -l paired-ends -M n -N 1 -y 'Annotated using prokka 1.15.6 from https://github.com/tseemann/prokka' -Z ecoli_k12\/ecoli_k12\.err -i ecoli_k12\/ecoli_k12\.fsa 2> /dev/null
+[tbl2asn-forever] Found Prokka input, correcting dates in .gbf|.sqn files.
+[tbl2asn-forever] Correcting dates in ecoli_k12/ecoli_k12.gbf
+[tbl2asn-forever] Correcting dates in ecoli_k12/ecoli_k12.sqn
+[tbl2asn-forever] Dates changed from 01-JAN-2019 to 25-DEC-2026
+[07:31:51] Deleting unwanted file: ecoli_k12/errorsummary.val
+[07:31:51] Deleting unwanted file: ecoli_k12/ecoli_k12.dr
+[07:31:51] Deleting unwanted file: ecoli_k12/ecoli_k12.fixedproducts
+[07:31:51] Deleting unwanted file: ecoli_k12/ecoli_k12.ecn
+[07:31:51] Deleting unwanted file: ecoli_k12/ecoli_k12.val
+[07:31:51] Repairing broken .GBK output that tbl2asn produces...
+[07:31:51] Running: sed 's/COORDINATES: profile/COORDINATES:profile/' < ecoli_k12\/ecoli_k12\.gbf > ecoli_k12\/ecoli_k12\.gbk
+[07:31:51] Deleting unwanted file: ecoli_k12/ecoli_k12.gbf
+[07:31:51] Output files:
+[07:31:51] ecoli_k12/ecoli_k12.sqn
+[07:31:51] ecoli_k12/ecoli_k12.fsa
+[07:31:51] ecoli_k12/ecoli_k12.faa
+[07:31:51] ecoli_k12/ecoli_k12.tsv
+[07:31:51] ecoli_k12/ecoli_k12.txt
+[07:31:51] ecoli_k12/ecoli_k12.err
+[07:31:51] ecoli_k12/ecoli_k12.log
+[07:31:51] ecoli_k12/ecoli_k12.gff
+[07:31:51] ecoli_k12/ecoli_k12.fna
+[07:31:51] ecoli_k12/ecoli_k12.ffn
+[07:31:51] ecoli_k12/ecoli_k12.gbk
+[07:31:51] ecoli_k12/ecoli_k12.tbl
+[07:31:51] Annotation finished successfully.
+[07:31:51] Walltime used: 8.15 minutes
+[07:31:51] If you use this result please cite the Prokka paper:
+[07:31:51] Seemann T (2014) Prokka: rapid prokaryotic genome annotation. Bioinformatics. 30(14):2068-9.
+[07:31:51] Type 'prokka --citation' for more details.
+[07:31:51] Share and enjoy!
